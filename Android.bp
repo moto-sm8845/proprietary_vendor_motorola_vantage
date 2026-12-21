@@ -10025,9 +10025,9 @@ android_app_import {
     name: "MotorolaSettingsProvider",
     owner: "motorola",
     apk: "proprietary/system_ext/priv-app/MotorolaSettingsProvider/MotorolaSettingsProvider.apk",
-    preprocessed: true,
-    presigned: true,
+    certificate: "platform",
     dex_preopt: {
+
         enabled: false,
     },
     privileged: true,
@@ -10322,6 +10322,82 @@ cc_prebuilt_binary {
     soc_specific: true,
 }
 
+
+cc_prebuilt_library_shared {
+    name: "libqfp-service",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libqfp-service.so",
+            ],
+            shared_libs: [
+                "libc",
+                "libcutils",
+                "liblog",
+                "libutils",
+                "libhidlbase",
+                "libhidltransport",
+                "libbase",
+                "libbinder_ndk",
+                "libbinder",
+                "libc++",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "qfp-daemon",
+    owner: "motorola",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/hw/qfp-daemon",
+            ],
+            shared_libs: [
+                "libbase",
+                "libbinder_ndk",
+                "libc",
+                "libcutils",
+                "liblog",
+                "libutils",
+                "libqfp-service",
+                "libhidlbase",
+                "libhidltransport",
+                "com.motorola.hardware.biometric.fingerprint-V3-ndk",
+                "libc++",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    relative_install_path: "hw",
+    soc_specific: true,
+}
+
+prebuilt_etc_xml {
+    name: "qfp-daemon.xml",
+    owner: "motorola",
+    src: "proprietary/vendor/etc/vintf/manifest/qfp-daemon.xml",
+    filename_from_src: true,
+    sub_dir: "vintf/manifest",
+    soc_specific: true,
+}
+
 sh_binary {
     name: "motsettings",
     owner: "motorola",
@@ -10329,3 +10405,4 @@ sh_binary {
     filename: "motsettings",
     system_ext_specific: true,
 }
+

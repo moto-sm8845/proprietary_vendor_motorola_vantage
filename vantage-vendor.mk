@@ -3376,6 +3376,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/vendor/etc/init/android.hardware.biometrics.face-service.face.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.biometrics.face-service.face.rc \
     vendor/motorola/vantage/proprietary/vendor/etc/init/com.motorola.hardware.display.panel-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/com.motorola.hardware.display.panel-service.rc \
     vendor/motorola/vantage/proprietary/vendor/etc/init/nfc-service-st.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nfc-service-st.rc \
+    vendor/motorola/vantage/proprietary/vendor/etc/init/qfp-daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qfp-daemon.rc \
     vendor/motorola/vantage/proprietary/vendor/etc/init/vendor.qti.camera.provider-service_64.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.camera.provider-service_64.rc \
     vendor/motorola/vantage/proprietary/vendor/etc/libnfc-hal-st-felica.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-hal-st-felica.conf \
     vendor/motorola/vantage/proprietary/vendor/etc/libnfc-hal-st-uicc.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-hal-st-uicc.conf \
@@ -3383,7 +3384,10 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/vendor/etc/libnfc-nci-st-felica.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci-st-felica.conf \
     vendor/motorola/vantage/proprietary/vendor/etc/libnfc-nci-st.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci-st.conf \
     vendor/motorola/vantage/proprietary/vendor/etc/libnfc-nci.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci.conf \
+    vendor/motorola/vantage/proprietary/vendor/etc/permissions/qti_fingerprint_interface.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/qti_fingerprint_interface.xml \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/als_comp_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/als_comp_config.xml \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/als_comp_tf_small_boe_dc0.config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/als_comp_tf_small_boe_dc0.config \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/als_comp_tf_small_boe_dc1.config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/als_comp_tf_small_boe_dc1.config \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/bmp5_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/bmp5_0.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_camgest.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_camgest.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_chopchop.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_chopchop.json \
@@ -3416,6 +3420,9 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/vendor/etc/st54l_conf_felica_ds.txt:$(TARGET_COPY_OUT_VENDOR)/etc/st54l_conf_felica_ds.txt \
     vendor/motorola/vantage/proprietary/vendor/etc/st54l_conf_felica_ss.txt:$(TARGET_COPY_OUT_VENDOR)/etc/st54l_conf_felica_ss.txt \
     vendor/motorola/vantage/proprietary/vendor/etc/st54l_conf_ss.txt:$(TARGET_COPY_OUT_VENDOR)/etc/st54l_conf_ss.txt \
+    vendor/motorola/vantage/proprietary/vendor/etc/te/dsp:$(TARGET_COPY_OUT_VENDOR)/etc/te/dsp \
+    vendor/motorola/vantage/proprietary/vendor/etc/te/mdm:$(TARGET_COPY_OUT_VENDOR)/etc/te/mdm \
+    vendor/motorola/vantage/proprietary/vendor/etc/te/vsensors:$(TARGET_COPY_OUT_VENDOR)/etc/te/vsensors \
     vendor/motorola/vantage/proprietary/vendor/etc/thermal-engine-vantage-aifastc.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-vantage-aifastc.conf \
     vendor/motorola/vantage/proprietary/vendor/etc/thermal-engine-vantage-camera.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-vantage-camera.conf \
     vendor/motorola/vantage/proprietary/vendor/etc/thermal-engine-vantage-fastc.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-vantage-fastc.conf \
@@ -3424,6 +3431,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/vendor/etc/thermal-engine-vantage-mini.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-vantage-mini.conf \
     vendor/motorola/vantage/proprietary/vendor/etc/thermal-engine-vantage-perf.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-vantage-perf.conf \
     vendor/motorola/vantage/proprietary/vendor/etc/thermal-engine-vantage-wl.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-vantage-wl.conf \
+    vendor/motorola/vantage/proprietary/vendor/etc/thermal-engine-vantage.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-vantage.conf \
     vendor/motorola/vantage/proprietary/vendor/etc/thermal-engine.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine.conf \
     vendor/motorola/vantage/proprietary/vendor/etc/thp/goodix_config.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/thp/goodix_config.cfg \
     vendor/motorola/vantage/proprietary/vendor/etc/thp/goodix_firmware.bin:$(TARGET_COPY_OUT_VENDOR)/etc/thp/goodix_firmware.bin \
@@ -3730,6 +3738,7 @@ PRODUCT_PACKAGES += \
     vendor.arcsoft.hardware.camera.postproc-V2-ndk \
     vendor.qti.hardware.camera.aon-service-impl \
     vendor.qti.hardware.camera.offlinecamera-service-impl \
+    libqfp-service \
     vendor.qti.hardware.fingerprint@1.0 \
     MotoSignatureApp \
     HotwordEnrollmentXGoogleHEXAGON_WIDEBAND \
@@ -3740,6 +3749,7 @@ PRODUCT_PACKAGES += \
     com.android.hotwordenrollment.common.util \
     com.motorola.hardware.display.panel-service.xml \
     face-default_4.xml \
+    qfp-daemon.xml \
     vendor.qti.camera.aon-impl.xml \
     vendor.qti.camera.offlinecamera-impl.xml \
     vendor.qti.camera.provider.xml \
@@ -3747,6 +3757,7 @@ PRODUCT_PACKAGES += \
     android.hardware.biometrics.face-service.face-isv \
     android.hardware.nfc-service-st \
     com.motorola.hardware.display.panel-service \
+    qfp-daemon \
     vendor.qti.camera.provider-service_64 \
     mot_vsync_psd \
     motsettings
