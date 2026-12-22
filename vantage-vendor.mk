@@ -3691,6 +3691,7 @@ PRODUCT_PACKAGES += \
     libchinodeevautils \
     libchinodehmeutils \
     libcom.qti.chinodeutils \
+    libgdix_tsc \
     libhdr10plus \
     libhdr_impl \
     libhme \
@@ -3719,6 +3720,7 @@ PRODUCT_PACKAGES += \
     libopencv \
     libopencv3a \
     libproj_sot \
+    libqfp-service \
     libqll \
     libqllengine \
     libqsegnet \
@@ -3738,7 +3740,6 @@ PRODUCT_PACKAGES += \
     vendor.arcsoft.hardware.camera.postproc-V2-ndk \
     vendor.qti.hardware.camera.aon-service-impl \
     vendor.qti.hardware.camera.offlinecamera-service-impl \
-    libqfp-service \
     vendor.qti.hardware.fingerprint@1.0 \
     MotoSignatureApp \
     HotwordEnrollmentXGoogleHEXAGON_WIDEBAND \
@@ -3760,4 +3761,5 @@ PRODUCT_PACKAGES += \
     qfp-daemon \
     vendor.qti.camera.provider-service_64 \
     mot_vsync_psd \
+    odm_tsc \
     motsettings

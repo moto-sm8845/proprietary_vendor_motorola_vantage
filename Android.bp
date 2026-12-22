@@ -8392,6 +8392,32 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libgdix_tsc",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libgdix_tsc.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libhdr10plus",
     owner: "motorola",
     strip: {
@@ -9349,6 +9375,38 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libqfp-service",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libqfp-service.so",
+            ],
+            shared_libs: [
+                "libc",
+                "libcutils",
+                "liblog",
+                "libutils",
+                "libhidlbase",
+                "libhidltransport",
+                "libbase",
+                "libbinder_ndk",
+                "libbinder",
+                "libc++",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libqll",
     owner: "motorola",
     strip: {
@@ -10027,7 +10085,6 @@ android_app_import {
     apk: "proprietary/system_ext/priv-app/MotorolaSettingsProvider/MotorolaSettingsProvider.apk",
     certificate: "platform",
     dex_preopt: {
-
         enabled: false,
     },
     privileged: true,
@@ -10080,6 +10137,15 @@ prebuilt_etc_xml {
     name: "face-default_4.xml",
     owner: "motorola",
     src: "proprietary/vendor/etc/vintf/manifest/face-default_4.xml",
+    filename_from_src: true,
+    sub_dir: "vintf/manifest",
+    soc_specific: true,
+}
+
+prebuilt_etc_xml {
+    name: "qfp-daemon.xml",
+    owner: "motorola",
+    src: "proprietary/vendor/etc/vintf/manifest/qfp-daemon.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     soc_specific: true,
@@ -10161,9 +10227,6 @@ cc_prebuilt_binary {
                 "libmediandk",
                 "libnativewindow",
                 "libcrypto",
-                // The AOSP V4 NDK modules install the same sonames this blob
-                // was linked against, and the source HAL links them too, so
-                // they own those paths in the vendor image.
                 "android.hardware.biometrics.face-V4-ndk",
                 "android.hardware.biometrics.common-V4-ndk",
                 "android.hardware.keymaster-V4-ndk",
@@ -10234,6 +10297,40 @@ cc_prebuilt_binary {
                 "libbase",
                 "libc++",
                 "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    relative_install_path: "hw",
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "qfp-daemon",
+    owner: "motorola",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/hw/qfp-daemon",
+            ],
+            shared_libs: [
+                "libbase",
+                "libbinder_ndk",
+                "libc",
+                "libcutils",
+                "liblog",
+                "libutils",
+                "libqfp-service",
+                "libhidlbase",
+                "libhidltransport",
+                "com.motorola.hardware.biometric.fingerprint-V3-ndk",
+                "libc++",
                 "libm",
                 "libdl",
             ],
@@ -10322,59 +10419,18 @@ cc_prebuilt_binary {
     soc_specific: true,
 }
 
-
-cc_prebuilt_library_shared {
-    name: "libqfp-service",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libqfp-service.so",
-            ],
-            shared_libs: [
-                "libc",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libhidlbase",
-                "libhidltransport",
-                "libbase",
-                "libbinder_ndk",
-                "libbinder",
-                "libc++",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
 cc_prebuilt_binary {
-    name: "qfp-daemon",
+    name: "odm_tsc",
     owner: "motorola",
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/bin/hw/qfp-daemon",
+                "proprietary/vendor/bin/odm_tsc",
             ],
             shared_libs: [
-                "libbase",
-                "libbinder_ndk",
-                "libc",
-                "libcutils",
                 "liblog",
-                "libutils",
-                "libqfp-service",
-                "libhidlbase",
-                "libhidltransport",
-                "com.motorola.hardware.biometric.fingerprint-V3-ndk",
                 "libc++",
+                "libc",
                 "libm",
                 "libdl",
             ],
@@ -10385,16 +10441,6 @@ cc_prebuilt_binary {
         none: true,
     },
     prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "qfp-daemon.xml",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/qfp-daemon.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
     soc_specific: true,
 }
 
@@ -10405,4 +10451,3 @@ sh_binary {
     filename: "motsettings",
     system_ext_specific: true,
 }
-
