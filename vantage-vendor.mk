@@ -3357,6 +3357,10 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/product/etc/permissions/privapp-permissions-com.motorola.camera5.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-com.motorola.camera5.xml \
     vendor/motorola/vantage/proprietary/product/etc/sysconfig/hiddenapi-whitelist-com.motorola.camera5.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/hiddenapi-whitelist-com.motorola.camera5.xml \
     vendor/motorola/vantage/proprietary/product/etc/sysconfig/initial-package-stopped-states-com.motorola.camera5.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/initial-package-stopped-states-com.motorola.camera5.xml \
+    vendor/motorola/vantage/proprietary/recovery/root/data/vendor/touchscreen/fw/goodix_config.cfg:$(TARGET_COPY_OUT_RECOVERY)/root/data/vendor/touchscreen/fw/goodix_config.cfg \
+    vendor/motorola/vantage/proprietary/recovery/root/data/vendor/touchscreen/fw/goodix_firmware.bin:$(TARGET_COPY_OUT_RECOVERY)/root/data/vendor/touchscreen/fw/goodix_firmware.bin \
+    vendor/motorola/vantage/proprietary/recovery/root/data/vendor/touchscreen/fw/odm_tsc_cfg.ini:$(TARGET_COPY_OUT_RECOVERY)/root/data/vendor/touchscreen/fw/odm_tsc_cfg.ini \
+    vendor/motorola/vantage/proprietary/recovery/root/data/vendor/touchscreen/fw/thp_cfg_9916.bin:$(TARGET_COPY_OUT_RECOVERY)/root/data/vendor/touchscreen/fw/thp_cfg_9916.bin \
     vendor/motorola/vantage/proprietary/system/etc/permissions/com.motorola.motosignature.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.motorola.motosignature.xml \
     vendor/motorola/vantage/proprietary/system/etc/permissions/moto-core_services.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/moto-core_services.xml \
     vendor/motorola/vantage/proprietary/system/etc/permissions/moto-settings.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/moto-settings.xml \
@@ -3390,7 +3394,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/vendor/etc/libnfc-nci-st.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci-st.conf \
     vendor/motorola/vantage/proprietary/vendor/etc/libnfc-nci.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci.conf \
     vendor/motorola/vantage/proprietary/vendor/etc/permissions/com.motorola.camera.extensions.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/com.motorola.camera.extensions.xml \
-    vendor/motorola/vantage/proprietary/vendor/etc/permissions/qti_fingerprint_interface.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/qti_fingerprint_interface.xml \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/als_comp_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/als_comp_config.xml \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/als_comp_tf_small_boe_dc0.config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/als_comp_tf_small_boe_dc0.config \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/als_comp_tf_small_boe_dc1.config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/als_comp_tf_small_boe_dc1.config \
@@ -3697,6 +3700,10 @@ PRODUCT_PACKAGES += \
     libchinodeevautils \
     libchinodehmeutils \
     libcom.qti.chinodeutils \
+    libgdix_afe \
+    libgdix_tsa_vantage \
+    libgdix_tsc \
+    libgdix_tsd \
     libhdr10plus \
     libhdr_impl \
     libhme \
@@ -3725,6 +3732,7 @@ PRODUCT_PACKAGES += \
     libopencv \
     libopencv3a \
     libproj_sot \
+    libqfp-service \
     libqll \
     libqllengine \
     libqsegnet \
@@ -3744,7 +3752,6 @@ PRODUCT_PACKAGES += \
     vendor.arcsoft.hardware.camera.postproc-V2-ndk \
     vendor.qti.hardware.camera.aon-service-impl \
     vendor.qti.hardware.camera.offlinecamera-service-impl \
-    libqfp-service \
     vendor.qti.hardware.fingerprint@1.0 \
     MotoSignatureApp \
     HotwordEnrollmentXGoogleHEXAGON_WIDEBAND \
@@ -3768,4 +3775,5 @@ PRODUCT_PACKAGES += \
     qfp-daemon \
     vendor.qti.camera.provider-service_64 \
     mot_vsync_psd \
+    odm_tsc \
     motsettings
