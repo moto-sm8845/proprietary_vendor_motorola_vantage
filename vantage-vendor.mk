@@ -3352,6 +3352,10 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/product/etc/permissions/com.motorola.moto-uirefresh.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.motorola.moto-uirefresh.xml \
+    vendor/motorola/vantage/proprietary/recovery/root/data/vendor/touchscreen/fw/goodix_config.cfg:$(TARGET_COPY_OUT_RECOVERY)/root/data/vendor/touchscreen/fw/goodix_config.cfg \
+    vendor/motorola/vantage/proprietary/recovery/root/data/vendor/touchscreen/fw/goodix_firmware.bin:$(TARGET_COPY_OUT_RECOVERY)/root/data/vendor/touchscreen/fw/goodix_firmware.bin \
+    vendor/motorola/vantage/proprietary/recovery/root/data/vendor/touchscreen/fw/odm_tsc_cfg.ini:$(TARGET_COPY_OUT_RECOVERY)/root/data/vendor/touchscreen/fw/odm_tsc_cfg.ini \
+    vendor/motorola/vantage/proprietary/recovery/root/data/vendor/touchscreen/fw/thp_cfg_9916.bin:$(TARGET_COPY_OUT_RECOVERY)/root/data/vendor/touchscreen/fw/thp_cfg_9916.bin \
     vendor/motorola/vantage/proprietary/system/etc/permissions/com.motorola.motosignature.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.motorola.motosignature.xml \
     vendor/motorola/vantage/proprietary/system/etc/permissions/moto-core_services.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/moto-core_services.xml \
     vendor/motorola/vantage/proprietary/system/etc/permissions/moto-settings.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/moto-settings.xml \
