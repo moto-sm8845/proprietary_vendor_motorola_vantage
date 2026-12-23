@@ -3392,6 +3392,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/als_comp_tf_small_boe_dc0.config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/als_comp_tf_small_boe_dc0.config \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/als_comp_tf_small_boe_dc1.config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/als_comp_tf_small_boe_dc1.config \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/bmp5_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/bmp5_0.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/json.lst:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/json.lst \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_camgest.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_camgest.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_chopchop.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_chopchop.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_ftm.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_ftm.json \
@@ -3746,7 +3747,6 @@ PRODUCT_PACKAGES += \
     vendor.arcsoft.hardware.camera.postproc-V2-ndk \
     vendor.qti.hardware.camera.aon-service-impl \
     vendor.qti.hardware.camera.offlinecamera-service-impl \
-    vendor.qti.hardware.fingerprint@1.0 \
     MotoSignatureApp \
     HotwordEnrollmentXGoogleHEXAGON_WIDEBAND \
     MotorolaSettingsProvider \
