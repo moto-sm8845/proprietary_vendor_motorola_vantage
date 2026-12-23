@@ -4,7 +4,6 @@
 
 service vendor.camera-provider /vendor/bin/hw/vendor.qti.camera.provider-service_64
     interface aidl android.hardware.camera.provider.ICameraProvider/vendor_qti/0
-    interface aidl com.motorola.hardware.camera.postprocess.IPostProcService/default
     interface aidl vendor.qti.hardware.camera.offlinecamera.IOfflineCameraService/default
     interface aidl vendor.qti.hardware.camera.aon.IAONService/default
     class hal
