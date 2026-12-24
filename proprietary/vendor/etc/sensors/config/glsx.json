@@ -1,0 +1,720 @@
+{
+  "config":{
+    "hw_platform": ["MTP", "Surf", "RCM", "QRD", "HDK"],
+    "platform_family": ["167"]
+  },
+  "glsx":{
+    "owner": "sns_glsx",
+    ".als":{
+      "owner": "sns_glsx",
+      ".config":{
+        "owner": "sns_glsx",
+        "is_dri":{ "type": "int", "ver": "0",
+          "data": "1"
+        },
+        "hw_id":{ "type": "int", "ver": "0",
+          "data": "0"
+        },
+        "res_idx":{ "type": "int", "ver": "0",
+          "data": "0"
+        },
+        "sync_stream":{ "type": "int", "ver": "0",
+          "data": "0"
+        }
+      }
+    }
+  },
+  "glsx_platform":{
+    "owner": "sns_glsx",
+    ".config":{
+      "owner": "sns_glsx",
+      "bus_type":{ "type": "int", "ver": "0",
+        "data": "0"
+      },
+      "bus_instance":{ "type": "int", "ver": "0",
+        "data": "4"
+      },
+      "slave_config":{ "type": "int", "ver": "0",
+        "data": "50"
+      },
+      "min_bus_speed_khz":{ "type": "int", "ver": "0",
+        "data": "1000"
+      },
+      "max_bus_speed_khz":{ "type": "int", "ver": "0",
+        "data": "1000"
+      },
+      "reg_addr_type":{ "type": "int", "ver": "0",
+        "data": "1"
+      },
+      "dri_irq_num":{ "type": "int", "ver": "0",
+        "data": "64"
+      },
+      "irq_pull_type":{ "type": "int", "ver": "0",
+        "data": "2"
+      },
+      "irq_is_chip_pin":{ "type": "int", "ver": "0",
+        "data": "1"
+      },
+      "irq_drive_strength":{ "type": "int", "ver": "0",
+        "data": "0"
+      },
+      "irq_trigger_type":{ "type": "int", "ver": "0",
+        "data": "1"
+      },
+      "num_rail":{ "type": "int", "ver": "0",
+        "data": "2"
+      },
+      "rail_on_state":{ "type": "int", "ver": "0",
+        "data": "2"
+      },
+      "vdd_rail":{ "type": "str", "ver": "0",
+        "data": "L1B_E0"
+      },
+      "vddio_rail":{ "type": "str", "ver": "0",
+        "data": "L2B_E0"
+      },
+      "rigid_body_type":{ "type": "int", "ver": "0",
+      "data": "0"
+      }
+    },
+    ".als":{
+      "owner": "sns_glsx",
+      ".dark_cali_raw_data":{
+        "owner": "sns_glsx",
+        "ch_R":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "ch_G":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "ch_B":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "ch_C":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "ch_W":{ "type": "flt", "ver": "0",
+          "data": "0"
+        }
+      },
+      ".ch_fac_cal":{
+        "owner": "sns_glsx",
+        "scale_ch0":{ "type": "flt", "ver": "0",
+          "data": "1"
+        },
+        "scale_ch1":{ "type": "flt", "ver": "0",
+          "data": "1"
+        },
+        "scale_ch2":{ "type": "flt", "ver": "0",
+          "data": "1"
+        },
+        "scale_ch3":{ "type": "flt", "ver": "0",
+          "data": "1"
+        },
+        "scale_ch4":{ "type": "flt", "ver": "0",
+          "data": "1"
+        }
+      },
+      ".amb_golden_raw_data":{
+        "owner": "sns_glsx",
+        "ch_R":{ "type": "flt", "ver": "0",
+          "data": "3.66687"
+        },
+        "ch_G":{ "type": "flt", "ver": "0",
+          "data": "2.776774"
+        },
+        "ch_B":{ "type": "flt", "ver": "0",
+          "data": "1.18326"
+        },
+        "ch_C":{ "type": "flt", "ver": "0",
+          "data": "8.064244"
+        },
+        "ch_W":{ "type": "flt", "ver": "0",
+          "data": "9.444698"
+        }
+      },
+      ".amb_cali_raw_data":{
+        "owner": "sns_glsx",
+        "ch_R":{ "type": "flt", "ver": "0",
+          "data": "3.66687"
+        },
+        "ch_G":{ "type": "flt", "ver": "0",
+          "data": "2.776774"
+        },
+        "ch_B":{ "type": "flt", "ver": "0",
+          "data": "1.18326"
+        },
+        "ch_C":{ "type": "flt", "ver": "0",
+          "data": "8.064244"
+        },
+        "ch_W":{ "type": "flt", "ver": "0",
+          "data": "9.444698"
+        }
+      },
+      ".lux_coef":{
+        "owner": "sns_glsx",
+        "Thre_1":{ "type": "flt", "ver": "0",
+          "data": "0.5"
+        },
+        "Thre_2":{ "type": "flt", "ver": "0",
+          "data": "1.15"
+        },
+        "lowAlsGThre":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "lowAlsCoef":{ "type": "flt", "ver": "0",
+          "data": "180.0"
+        },
+        "alsTranma1_0":{ "type": "flt", "ver": "0",
+          "data": "10.4682335"
+        },
+        "alsTranma1_1":{ "type": "flt", "ver": "0",
+          "data": "48.18668863"
+        },
+        "alsTranma1_2":{ "type": "flt", "ver": "0",
+          "data": "36.73422093"
+        },
+        "alsTranma1_3":{ "type": "flt", "ver": "0",
+          "data": "14.20740977"
+        },
+        "alsTranma1_4":{ "type": "flt", "ver": "0",
+          "data": "15.93263479"
+        },
+        "alsTranma2_0":{ "type": "flt", "ver": "0",
+          "data": "12.78178348"
+        },
+        "alsTranma2_1":{ "type": "flt", "ver": "0",
+          "data": "83.8151535"
+        },
+        "alsTranma2_2":{ "type": "flt", "ver": "0",
+          "data": "3.444347979"
+        },
+        "alsTranma2_3":{ "type": "flt", "ver": "0",
+          "data": "25.67490799"
+        },
+        "alsTranma2_4":{ "type": "flt", "ver": "0",
+          "data": "-7.622788137"
+        },
+        "alsTranma3_0":{ "type": "flt", "ver": "0",
+          "data": "12.78178348"
+        },
+        "alsTranma3_1":{ "type": "flt", "ver": "0",
+          "data": "83.8151535"
+        },
+        "alsTranma3_2":{ "type": "flt", "ver": "0",
+          "data": "3.444347979"
+        },
+        "alsTranma3_3":{ "type": "flt", "ver": "0",
+          "data": "25.67490799"
+        },
+        "alsTranma3_4":{ "type": "flt", "ver": "0",
+          "data": "-7.622788137"
+        }
+      },
+      ".cct_coef":{
+        "owner": "sns_glsx",
+        "low_0_0":{ "type": "flt", "ver": "0",
+          "data": "0.07444228"
+        },
+        "low_0_1":{ "type": "flt", "ver": "0",
+          "data": "0.2456664"
+        },
+        "low_0_2":{ "type": "flt", "ver": "0",
+          "data": "-0.254148513"
+        },
+        "low_0_3":{ "type": "flt", "ver": "0",
+          "data": "0.04176149"
+        },
+        "low_0_4":{ "type": "flt", "ver": "0",
+          "data": "-0.016199808"
+        },
+        "low_1_0":{ "type": "flt", "ver": "0",
+          "data": "0.02027644"
+        },
+        "low_1_1":{ "type": "flt", "ver": "0",
+          "data": "0.286479528"
+        },
+        "low_1_2":{ "type": "flt", "ver": "0",
+          "data": "-0.147073287"
+        },
+        "low_1_3":{ "type": "flt", "ver": "0",
+          "data": "0.033677893"
+        },
+        "low_1_4":{ "type": "flt", "ver": "0",
+          "data": "-0.008906655"
+        },
+        "low_2_0":{ "type": "flt", "ver": "0",
+          "data": "-0.079704883"
+        },
+        "low_2_1":{ "type": "flt", "ver": "0",
+          "data": "0.061090343"
+        },
+        "low_2_2":{ "type": "flt", "ver": "0",
+          "data": "0.755122633"
+        },
+        "low_2_3":{ "type": "flt", "ver": "0",
+          "data": "0.016039675"
+        },
+        "low_2_4":{ "type": "flt", "ver": "0",
+          "data": "0.001402797"
+        },
+        "high_0_0":{ "type": "flt", "ver": "0",
+          "data": "0.022753025"
+        },
+        "high_0_1":{ "type": "flt", "ver": "0",
+          "data": "0.134197327"
+        },
+        "high_0_2":{ "type": "flt", "ver": "0",
+          "data": "0.150977571"
+        },
+        "high_0_3":{ "type": "flt", "ver": "0",
+          "data": "0.028243503"
+        },
+        "high_0_4":{ "type": "flt", "ver": "0",
+          "data": "-0.00701334"
+        },
+        "high_1_0":{ "type": "flt", "ver": "0",
+          "data": "0.007514799"
+        },
+        "high_1_1":{ "type": "flt", "ver": "0",
+          "data": "0.157730906"
+        },
+        "high_1_2":{ "type": "flt", "ver": "0",
+          "data": "0.204207491"
+        },
+        "high_1_3":{ "type": "flt", "ver": "0",
+          "data": "0.02962984"
+        },
+        "high_1_4":{ "type": "flt", "ver": "0",
+          "data": "-0.010219333"
+        },
+        "high_2_0":{ "type": "flt", "ver": "0",
+          "data": "-0.10400623"
+        },
+        "high_2_1":{ "type": "flt", "ver": "0",
+          "data": "0.201620633"
+        },
+        "high_2_2":{ "type": "flt", "ver": "0",
+          "data": "0.730016057"
+        },
+        "high_2_3":{ "type": "flt", "ver": "0",
+          "data": "-0.003236658"
+        },
+        "high_2_4":{ "type": "flt", "ver": "0",
+          "data": "-0.012617808"
+        }
+      }
+    },
+    ".prox":{
+      "owner": "sns_glsx",
+      ".cali_3cm":{
+        "owner": "sns_glsx",
+        "fac_ps_near_th":{ "type": "flt", "ver": "0",
+          "data": "4000"
+        },
+        "fac_ps_base":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "fac_ps_far_th":{ "type": "flt", "ver": "0",
+          "data": "3500"
+        },
+        "uncover":{ "type": "flt", "ver": "0",
+          "data": "3500"
+        },
+        "cover":{ "type": "flt", "ver": "0",
+          "data": "4000"
+        },
+        "default_near_th":{ "type": "flt", "ver": "0",
+          "data": "4000"
+        },
+        "default_far_th":{ "type": "flt", "ver": "0",
+          "data": "3500"
+        },
+        "default_uncover":{ "type": "flt", "ver": "0",
+          "data": "3500"
+        },
+        "default_cover":{ "type": "flt", "ver": "0",
+          "data": "4000"
+        },
+        "high_coeff":{ "type": "flt", "ver": "0",
+          "data": "0.5"
+        },
+        "low_coeff":{ "type": "flt", "ver": "0",
+          "data": "0.2"
+        }
+      },
+      ".cali_20cm":{
+        "owner": "sns_glsx",
+        "fac_ps_near_th":{ "type": "flt", "ver": "0",
+          "data": "3"
+        },
+        "fac_ps_base":{ "type": "flt", "ver": "0",
+          "data": "23"
+        },
+        "fac_ps_far_th":{ "type": "flt", "ver": "0",
+          "data": "1"
+        },
+        "uncover":{ "type": "flt", "ver": "0",
+          "data": "100"
+        },
+        "cover":{ "type": "flt", "ver": "0",
+          "data": "147"
+        },
+        "default_near_th":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "default_far_th":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "default_uncover":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "default_cover":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "high_coeff":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "low_coeff":{ "type": "flt", "ver": "0",
+          "data": "0"
+        }
+      },
+      ".cali_70cm":{
+        "owner": "sns_glsx",
+        "fac_ps_near_th":{ "type": "flt", "ver": "0",
+          "data": "3"
+        },
+        "fac_ps_base":{ "type": "flt", "ver": "0",
+          "data": "23"
+        },
+        "fac_ps_far_th":{ "type": "flt", "ver": "0",
+          "data": "1"
+        },
+        "uncover":{ "type": "flt", "ver": "0",
+          "data": "100"
+        },
+        "cover":{ "type": "flt", "ver": "0",
+          "data": "147"
+        },
+        "default_near_th":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "default_far_th":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "default_uncover":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "default_cover":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "high_coeff":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "low_coeff":{ "type": "flt", "ver": "0",
+          "data": "0"
+        }
+      },
+      ".def_config_3cm":{
+        "owner": "sns_glsx",
+        "pulse_num":{ "type": "int", "ver": "0",
+          "data": "1"
+        },
+        "pulse_len":{ "type": "int", "ver": "0",
+          "data": "128"
+        },
+        "ldr_isink0":{ "type": "int", "ver": "0",
+          "data": "20"
+        },
+        "ldr_isink1":{ "type": "int", "ver": "0",
+          "data": "20"
+        },
+        "prx_indoor_gain":{ "type": "int", "ver": "0",
+          "data": "8"
+        },
+        "prx_indoor_sat_l":{ "type": "int", "ver": "0",
+          "data": "1000"
+        },
+        "prx_indoor_sat_h":{ "type": "int", "ver": "0",
+          "data": "90000"
+        },
+        "prx_outdoor_gain":{ "type": "int", "ver": "0",
+          "data": "2"
+        },
+        "prx_outdoor_sat_l":{ "type": "int", "ver": "0",
+          "data": "10000"
+        },
+        "prx_outdoor_sat_h":{ "type": "int", "ver": "0",
+          "data": "90000"
+        },
+        "prx_highlight_near_ratio_k":{ "type": "int", "ver": "0",
+          "data": "3000"
+        },
+        "prx_highlight_far_ratio_k":{ "type": "int", "ver": "0",
+          "data": "3000"
+        },
+        "prx_sync_delay":{ "type": "int", "ver": "0",
+          "data": "0"
+        },
+        "report_ps_algo_result":{ "type": "int", "ver": "0",
+          "data": "2"
+        },
+        "als_c_th_k":{ "type": "int", "ver": "0",
+          "data": "1000"
+        },
+        "far_coef_low_light_k":{ "type": "int", "ver": "0",
+          "data": "100"
+        },
+        "adjust_weight_temp_k":{ "type": "int", "ver": "1",
+          "data": "10"
+        }
+      },
+      ".def_config_20cm":{
+        "owner": "sns_glsx",
+        "pulse_num":{ "type": "int", "ver": "0",
+          "data": "1"
+        },
+        "pulse_len":{ "type": "int", "ver": "0",
+          "data": "128"
+        },
+        "ldr_isink0":{ "type": "int", "ver": "0",
+          "data": "20"
+        },
+        "ldr_isink1":{ "type": "int", "ver": "0",
+          "data": "20"
+        },
+        "prx_indoor_gain":{ "type": "int", "ver": "0",
+          "data": "16"
+        },
+        "prx_indoor_sat_l":{ "type": "int", "ver": "0",
+          "data": "1000"
+        },
+        "prx_indoor_sat_h":{ "type": "int", "ver": "0",
+          "data": "90000"
+        },
+        "prx_outdoor_gain":{ "type": "int", "ver": "0",
+          "data": "2"
+        },
+        "prx_outdoor_sat_l":{ "type": "int", "ver": "0",
+          "data": "10000"
+        },
+        "prx_outdoor_sat_h":{ "type": "int", "ver": "0",
+          "data": "90000"
+        },
+        "prx_highlight_near_ratio_k":{ "type": "int", "ver": "0",
+          "data": "3000"
+        },
+        "prx_highlight_far_ratio_k":{ "type": "int", "ver": "0",
+          "data": "3000"
+        },
+        "prx_sync_delay":{ "type": "int", "ver": "0",
+          "data": "0"
+        },
+        "report_ps_algo_result":{ "type": "int", "ver": "0",
+          "data": "2"
+        },
+        "als_c_th_k":{ "type": "int", "ver": "0",
+          "data": "1000"
+        },
+        "far_coef_low_light_k":{ "type": "int", "ver": "0",
+          "data": "100"
+        },
+        "adjust_weight_temp_k":{ "type": "int", "ver": "1",
+          "data": "10"
+        }
+      },
+      ".def_config_70cm":{
+        "owner": "sns_glsx",
+        "pulse_num":{ "type": "int", "ver": "0",
+          "data": "1"
+        },
+        "pulse_len":{ "type": "int", "ver": "0",
+          "data": "128"
+        },
+        "ldr_isink0":{ "type": "int", "ver": "0",
+          "data": "20"
+        },
+        "ldr_isink1":{ "type": "int", "ver": "0",
+          "data": "20"
+        },
+        "prx_indoor_gain":{ "type": "int", "ver": "0",
+          "data": "16"
+        },
+        "prx_indoor_sat_l":{ "type": "int", "ver": "0",
+          "data": "1000"
+        },
+        "prx_indoor_sat_h":{ "type": "int", "ver": "0",
+          "data": "90000"
+        },
+        "prx_outdoor_gain":{ "type": "int", "ver": "0",
+          "data": "2"
+        },
+        "prx_outdoor_sat_l":{ "type": "int", "ver": "0",
+          "data": "10000"
+        },
+        "prx_outdoor_sat_h":{ "type": "int", "ver": "0",
+          "data": "90000"
+        },
+        "prx_highlight_near_ratio_k":{ "type": "int", "ver": "0",
+          "data": "3000"
+        },
+        "prx_highlight_far_ratio_k":{ "type": "int", "ver": "0",
+          "data": "3000"
+        },
+        "prx_sync_delay":{ "type": "int", "ver": "0",
+          "data": "0"
+        },
+        "report_ps_algo_result":{ "type": "int", "ver": "0",
+          "data": "2"
+        },
+        "als_c_th_k":{ "type": "int", "ver": "0",
+          "data": "1000"
+        },
+        "far_coef_low_light_k":{ "type": "int", "ver": "0",
+          "data": "100"
+        },
+        "adjust_weight_temp_k":{ "type": "int", "ver": "1",
+          "data": "10"
+        }
+      },
+      ".temp_cali_coef_3cm":{
+        "owner": "sns_glsx",
+        "enable":{ "type": "flt", "ver": "0",
+          "data": "10"
+        },
+        "T0":{ "type": "flt", "ver": "0",
+          "data": "30"
+        },
+        "K_H":{ "type": "flt", "ver": "0",
+          "data": "0.00567"
+        },
+        "K_L":{ "type": "flt", "ver": "0",
+          "data": "-0.00319"
+        }
+      },
+      ".temp_cali_coef_20cm":{
+        "owner": "sns_glsx",
+        "enable":{ "type": "flt", "ver": "0",
+          "data": "10"
+        },
+        "T0":{ "type": "flt", "ver": "0",
+          "data": "30"
+        },
+        "K_H":{ "type": "flt", "ver": "0",
+          "data": "0.00567"
+        },
+        "K_L":{ "type": "flt", "ver": "0",
+          "data": "-0.00319"
+        }
+      },
+      ".temp_cali_coef_70cm":{
+        "owner": "sns_glsx",
+        "enable":{ "type": "flt", "ver": "0",
+          "data": "10"
+        },
+        "T0":{ "type": "flt", "ver": "0",
+          "data": "30"
+        },
+        "K_H":{ "type": "flt", "ver": "0",
+          "data": "0.00567"
+        },
+        "K_L":{ "type": "flt", "ver": "0",
+          "data": "-0.00319"
+        }
+      }
+    },
+    ".misc_info":{
+      "owner": "sns_glsx",
+        "reserved0":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "reserved1":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "fac_ps_3cm_th":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "fac_ps_base":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "fac_ps_5cm_th":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "reserved5":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "reserved6":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "reserved7":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "reserved8":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "reserved9":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "reserved10":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "reserved11":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "reserved12":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "reserved13":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "reserved14":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "reserved15":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "reserved16":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "reserved17":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "reserved18":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "reserved19":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "reserved20":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "reserved21":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "reserved22":{ "type": "flt", "ver": "0",
+          "data": "0"
+        },
+        "reserved23":{ "type": "flt", "ver": "0",
+          "data": "0"
+        }
+    },
+    ".sensor_reg_patch": {
+      "owner": "sns_glsx",
+      ".patches": {
+        "owner": "sns_glsx",
+        "reg_patch1": { "type": "str", "ver": "0",
+          "data": "0F0002C0"
+        },
+        "reg_patch2": { "type": "str", "ver": "0",
+          "data": ""
+        },
+        "reg_patch3": { "type": "str", "ver": "0",
+          "data": ""
+        },
+        "reg_patch4": { "type": "str", "ver": "0",
+          "data": ""
+        }
+      }
+    }
+  }
+}

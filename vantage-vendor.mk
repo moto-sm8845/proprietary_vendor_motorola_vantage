@@ -3393,15 +3393,36 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/als_comp_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/als_comp_config.xml \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/als_comp_tf_small_boe_dc0.config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/als_comp_tf_small_boe_dc0.config \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/als_comp_tf_small_boe_dc1.config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/als_comp_tf_small_boe_dc1.config \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/ak991x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/ak991x_0.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/bmp5_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/bmp5_0.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/chre_dynamic_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/chre_dynamic_sensors.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/glsx.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/glsx.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/icm4x6xx_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/icm4x6xx_0.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/json.lst:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/json.lst \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/molokai_ccd_base.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_ccd_base.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/molokai_ccd_v6_0_amd.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_ccd_v6_0_amd.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/molokai_ccd_v6_0_regs.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_ccd_v6_0_regs.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/molokai_ccd_v6_0_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_ccd_v6_0_sensors.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/molokai_ccd_v6_0_walk.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_ccd_v6_0_walk.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/molokai_dae.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_dae.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/molokai_default_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_default_sensors.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/molokai_dynamic_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_dynamic_sensors.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/molokai_irq.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_irq.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/molokai_power_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_power_0.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/molokai_qrd_default_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_qrd_default_sensors.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_camgest.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_camgest.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_chopchop.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_chopchop.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_drop.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_drop.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_free_fall.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_free_fall.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_ftm.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_ftm.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_ltv.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_ltv.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_shake.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_shake.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_stowed.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_stowed.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_tap.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_tap.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_vsync_psd.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_vsync_psd.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/qsh_ble.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_ble.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/qsh_camera_common_sm8845.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_camera_common_sm8845.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/qsh_camera_imx816_1_sm8845.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_camera_imx816_1_sm8845.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/sns_amd.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sns_amd.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/sns_aont.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sns_aont.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/sns_cm.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sns_cm.json \
@@ -3411,6 +3432,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/sns_direct_channel.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sns_direct_channel.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/sns_distance_bound.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sns_distance_bound.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/sns_dpc.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sns_dpc.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/sns_flight_md.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sns_flight_md.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/sns_fmv.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sns_fmv.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/sns_gyro_cal.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sns_gyro_cal.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/sns_mag_cal.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sns_mag_cal.json \
@@ -3421,6 +3443,8 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/sns_smd.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sns_smd.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/sns_tilt.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sns_tilt.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/sns_tilt_to_wake.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sns_tilt_to_wake.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/sns_transport_ppe.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sns_transport_ppe.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/tcs3448.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/tcs3448.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/sns_reg_config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/sns_reg_config \
     vendor/motorola/vantage/proprietary/vendor/etc/st54l_conf_ds.txt:$(TARGET_COPY_OUT_VENDOR)/etc/st54l_conf_ds.txt \
     vendor/motorola/vantage/proprietary/vendor/etc/st54l_conf_felica_ds.txt:$(TARGET_COPY_OUT_VENDOR)/etc/st54l_conf_felica_ds.txt \
