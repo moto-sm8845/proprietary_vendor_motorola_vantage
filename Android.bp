@@ -8414,6 +8414,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     soc_specific: true,
+    recovery_available: true,
 }
 
 cc_prebuilt_library_shared {
@@ -8438,6 +8439,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     soc_specific: true,
+    recovery_available: true,
 }
 
 cc_prebuilt_library_shared {
@@ -8464,6 +8466,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     soc_specific: true,
+    recovery_available: true,
 }
 
 cc_prebuilt_library_shared {
@@ -8491,6 +8494,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     soc_specific: true,
+    recovery_available: true,
 }
 
 cc_prebuilt_library_shared {
@@ -10436,6 +10440,14 @@ cc_prebuilt_binary {
     soc_specific: true,
 }
 
+sh_binary {
+    name: "init.qti.ese.strongbox",
+    owner: "motorola",
+    src: "proprietary/vendor/bin/init.qti.ese.strongbox.sh",
+    filename: "init.qti.ese.strongbox.sh",
+    soc_specific: true,
+}
+
 cc_prebuilt_binary {
     name: "mot_vsync_psd",
     owner: "motorola",
@@ -10490,6 +10502,7 @@ cc_prebuilt_binary {
     },
     prefer: true,
     soc_specific: true,
+    recovery_available: true,
 }
 
 sh_binary {

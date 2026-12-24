@@ -3379,6 +3379,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/vendor/etc/dolby_vision.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/dolby_vision.cfg \
     vendor/motorola/vantage/proprietary/vendor/etc/init/android.hardware.biometrics.face-service.face.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.biometrics.face-service.face.rc \
     vendor/motorola/vantage/proprietary/vendor/etc/init/com.motorola.hardware.display.panel-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/com.motorola.hardware.display.panel-service.rc \
+    vendor/motorola/vantage/proprietary/vendor/etc/init/init.qti.ese.strongbox.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.ese.strongbox.rc \
     vendor/motorola/vantage/proprietary/vendor/etc/init/nfc-service-st.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nfc-service-st.rc \
     vendor/motorola/vantage/proprietary/vendor/etc/init/qfp-daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qfp-daemon.rc \
     vendor/motorola/vantage/proprietary/vendor/etc/init/vendor.qti.camera.provider-service_64.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.camera.provider-service_64.rc \
@@ -3388,6 +3389,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/vendor/etc/libnfc-nci-st-felica.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci-st-felica.conf \
     vendor/motorola/vantage/proprietary/vendor/etc/libnfc-nci-st.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci-st.conf \
     vendor/motorola/vantage/proprietary/vendor/etc/libnfc-nci.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci.conf \
+    vendor/motorola/vantage/proprietary/vendor/etc/permissions/android.hardware.strongbox_keystore.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.strongbox_keystore.xml \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/als_comp_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/als_comp_config.xml \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/als_comp_tf_small_boe_dc0.config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/als_comp_tf_small_boe_dc0.config \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/als_comp_tf_small_boe_dc1.config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/als_comp_tf_small_boe_dc1.config \
@@ -3696,9 +3698,13 @@ PRODUCT_PACKAGES += \
     libchinodehmeutils \
     libcom.qti.chinodeutils \
     libgdix_afe \
+    libgdix_afe.recovery \
     libgdix_tsa_vantage \
+    libgdix_tsa_vantage.recovery \
     libgdix_tsc \
+    libgdix_tsc.recovery \
     libgdix_tsd \
+    libgdix_tsd.recovery \
     libhdr10plus \
     libhdr_impl \
     libhme \
@@ -3766,6 +3772,8 @@ PRODUCT_PACKAGES += \
     com.motorola.hardware.display.panel-service \
     qfp-daemon \
     vendor.qti.camera.provider-service_64 \
+    init.qti.ese.strongbox \
     mot_vsync_psd \
     odm_tsc \
+    odm_tsc.recovery \
     motsettings
