@@ -1,0 +1,19 @@
+{
+  "config":
+  {
+    "hw_platform": ["MTP", "Surf", "RCM", "QRD", "HDK"],
+    "platform_family": ["167"]
+  },
+  "mot_presence_flip":{
+    "owner": "mot_presence_flip",
+    ".params":{
+      "owner": "mot_presence_flip",
+      "hod_fps":{ "type": "flt", "ver": "0",
+        "data": "4.0"
+      },
+      "absence_delay_second":{ "type": "flt", "ver": "0",
+        "data": "10.0"
+      }
+    }
+  }
+}

@@ -3351,6 +3351,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/product/etc/CarrierSettings/s99999.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s99999.pb
 
 PRODUCT_COPY_FILES += \
+    vendor/motorola/vantage/proprietary/odm/etc/aac_richtap.config:$(TARGET_COPY_OUT_ODM)/etc/aac_richtap.config \
     vendor/motorola/vantage/proprietary/product/etc/permissions/com.motorola.camera5.vantage.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.motorola.camera5.vantage.xml \
     vendor/motorola/vantage/proprietary/product/etc/permissions/com.motorola.camera5.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.motorola.camera5.xml \
     vendor/motorola/vantage/proprietary/product/etc/permissions/deviceowner-configuration-com.motorola.camera5.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/deviceowner-configuration-com.motorola.camera5.xml \
@@ -3372,8 +3373,13 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/vendor/etc/audio/sku_alor/mixer_paths_alor_qrd.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_alor/mixer_paths_alor_qrd.xml \
     vendor/motorola/vantage/proprietary/vendor/etc/audio/sku_alor/resourcemanager_alor_qrd.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_alor/resourcemanager_alor_qrd.xml \
     vendor/motorola/vantage/proprietary/vendor/etc/audio_policy_volumes.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_volumes.xml \
+    vendor/motorola/vantage/proprietary/vendor/etc/bstconfig/bstai_hdr:$(TARGET_COPY_OUT_VENDOR)/etc/bstconfig/bstai_hdr \
+    vendor/motorola/vantage/proprietary/vendor/etc/bstconfig/hdrcfg.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/bstconfig/hdrcfg.cfg \
     vendor/motorola/vantage/proprietary/vendor/etc/camera/aec_golden_tele.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/aec_golden_tele.bin \
     vendor/motorola/vantage/proprietary/vendor/etc/camera/aec_golden_wide.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/aec_golden_wide.bin \
+    vendor/motorola/vantage/proprietary/vendor/etc/camera/arcsoft_calibration_u_dc.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/arcsoft_calibration_u_dc.bin \
+    vendor/motorola/vantage/proprietary/vendor/etc/camera/dc_golden_main.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/dc_golden_main.bin \
+    vendor/motorola/vantage/proprietary/vendor/etc/camera/dc_golden_wide.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/dc_golden_wide.bin \
     vendor/motorola/vantage/proprietary/vendor/etc/camera/dual_golden_tele.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/dual_golden_tele.bin \
     vendor/motorola/vantage/proprietary/vendor/etc/camera/dual_golden_wide.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/dual_golden_wide.bin \
     vendor/motorola/vantage/proprietary/vendor/etc/camera/mot_engine_config.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/mot_engine_config.bin \
@@ -3408,6 +3414,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/glsx.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/glsx.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/icm4x6xx_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/icm4x6xx_0.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/json.lst:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/json.lst \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/kaanapali_qsh_ble_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_qsh_ble_0.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/molokai_ccd_base.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_ccd_base.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/molokai_ccd_v6_0_amd.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_ccd_v6_0_amd.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/molokai_ccd_v6_0_regs.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_ccd_v6_0_regs.json \
@@ -3424,7 +3431,11 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_drop.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_drop.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_free_fall.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_free_fall.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_ftm.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_ftm.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_gpio_flip.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_gpio_flip.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_grab.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_grab.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_hinge.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_hinge.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_ltv.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_ltv.json \
+    vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_presence_flip.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_presence_flip.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_shake.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_shake.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_stowed.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_stowed.json \
     vendor/motorola/vantage/proprietary/vendor/etc/sensors/config/mot_tap.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/mot_tap.json \
@@ -3476,9 +3487,14 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/vendor/etc/thp/goodix_firmware.bin:$(TARGET_COPY_OUT_VENDOR)/etc/thp/goodix_firmware.bin \
     vendor/motorola/vantage/proprietary/vendor/etc/thp/odm_tsc_cfg.ini:$(TARGET_COPY_OUT_VENDOR)/etc/thp/odm_tsc_cfg.ini \
     vendor/motorola/vantage/proprietary/vendor/etc/thp/thp_cfg_9916.bin:$(TARGET_COPY_OUT_VENDOR)/etc/thp/thp_cfg_9916.bin \
+    vendor/motorola/vantage/proprietary/vendor/firmware/aw963xx_reg_0.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw963xx_reg_0.bin \
+    vendor/motorola/vantage/proprietary/vendor/firmware/mot_dw9784_tele_vantg.prog:$(TARGET_COPY_OUT_VENDOR)/firmware/mot_dw9784_tele_vantg.prog \
+    vendor/motorola/vantage/proprietary/vendor/firmware/mot_sem1218s_vantg.prog:$(TARGET_COPY_OUT_VENDOR)/firmware/mot_sem1218s_vantg.prog \
     vendor/motorola/vantage/proprietary/vendor/firmware/st54l_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/st54l_fw.bin \
     vendor/motorola/vantage/proprietary/vendor/firmware/st54l_fw_felica.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/st54l_fw_felica.bin \
+    vendor/motorola/vantage/proprietary/vendor/firmware/tfa98xx.cnt:$(TARGET_COPY_OUT_VENDOR)/firmware/tfa98xx.cnt \
     vendor/motorola/vantage/proprietary/vendor/lib64/camera/arcsoft_dc_calibration_u.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/arcsoft_dc_calibration_u.bin \
+    vendor/motorola/vantage/proprietary/vendor/lib64/camera/bitmlconfig.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/bitmlconfig.bin \
     vendor/motorola/vantage/proprietary/vendor/lib64/camera/camxfl115indices.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/camxfl115indices.bin \
     vendor/motorola/vantage/proprietary/vendor/lib64/camera/camxfl300v1indices.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/camxfl300v1indices.bin \
     vendor/motorola/vantage/proprietary/vendor/lib64/camera/camxfl300v2indices.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/camxfl300v2indices.bin \
@@ -3502,13 +3518,31 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/vendor/lib64/camera/com.qti.tuned.mot_imx816.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.mot_imx816.bin \
     vendor/motorola/vantage/proprietary/vendor/lib64/camera/com.qti.tuned.mot_imx882.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.mot_imx882.bin \
     vendor/motorola/vantage/proprietary/vendor/lib64/camera/com.qti.tuned.mot_s5kjns.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.mot_s5kjns.bin \
+    vendor/motorola/vantage/proprietary/vendor/lib64/camera/fdconfigoffline.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigoffline.bin \
     vendor/motorola/vantage/proprietary/vendor/lib64/camera/fdconfigpreview.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigpreview.bin \
+    vendor/motorola/vantage/proprietary/vendor/lib64/camera/fdconfigpreview.imx816.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigpreview.imx816.bin \
+    vendor/motorola/vantage/proprietary/vendor/lib64/camera/fdconfigpreview.mot_imx09a.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigpreview.mot_imx09a.bin \
+    vendor/motorola/vantage/proprietary/vendor/lib64/camera/fdconfigpreview.mot_imx882.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigpreview.mot_imx882.bin \
+    vendor/motorola/vantage/proprietary/vendor/lib64/camera/fdconfigpreview.mot_s5kjns.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigpreview.mot_s5kjns.bin \
     vendor/motorola/vantage/proprietary/vendor/lib64/camera/fdconfigpreviewlite.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigpreviewlite.bin \
+    vendor/motorola/vantage/proprietary/vendor/lib64/camera/fdconfigsecure.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigsecure.bin \
     vendor/motorola/vantage/proprietary/vendor/lib64/camera/fdconfigvideo.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideo.bin \
-    vendor/motorola/vantage/proprietary/vendor/lib64/camera/fdconfigvideolite.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideolite.bin
+    vendor/motorola/vantage/proprietary/vendor/lib64/camera/fdconfigvideo.imx816.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideo.imx816.bin \
+    vendor/motorola/vantage/proprietary/vendor/lib64/camera/fdconfigvideo.mot_imx09a.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideo.mot_imx09a.bin \
+    vendor/motorola/vantage/proprietary/vendor/lib64/camera/fdconfigvideo.mot_imx882.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideo.mot_imx882.bin \
+    vendor/motorola/vantage/proprietary/vendor/lib64/camera/fdconfigvideo.mot_s5kjns.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideo.mot_s5kjns.bin \
+    vendor/motorola/vantage/proprietary/vendor/lib64/camera/fdconfigvideolite.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideolite.bin \
+    vendor/motorola/vantage/proprietary/vendor/lib64/camera/imx816_1.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/imx816_1.pb \
+    vendor/motorola/vantage/proprietary/vendor/lib64/camera/qfdserviceconfig.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/qfdserviceconfig.bin
 
 PRODUCT_PACKAGES += \
     libnfc_vendor_extn_st \
+    com.mot.eeprom.mot_dw9784_imx882_eeprom \
+    com.mot.eeprom.mot_gt24p128g_imx09a_eeprom \
+    com.mot.eeprom.mot_gt24p128g_imx816_eeprom \
+    com.mot.eeprom.mot_gt24p128g_s5kjns_eeprom \
+    com.qti.ois.mot_dw9784_tele \
+    com.qti.ois.mot_sem1218s \
     com.qti.sensor.imx816 \
     com.qti.sensor.mot_imx09a \
     com.qti.sensor.mot_imx882 \
@@ -3634,6 +3668,7 @@ PRODUCT_PACKAGES += \
     com.qti.custom.settings \
     com.qti.feature2.afbrckt \
     com.qti.feature2.anchorsync \
+    com.qti.feature2.arcoffline \
     com.qti.feature2.arcrawpro \
     com.qti.feature2.demux \
     com.qti.feature2.derivedoffline \
@@ -3646,6 +3681,7 @@ PRODUCT_PACKAGES += \
     com.qti.feature2.memcpy \
     com.qti.feature2.metadataserializer \
     com.qti.feature2.mfsr \
+    com.qti.feature2.mfsr.titan \
     com.qti.feature2.ml \
     com.qti.feature2.mux \
     com.qti.feature2.qcfa \
@@ -3659,6 +3695,7 @@ PRODUCT_PACKAGES += \
     com.qti.feature2.statsregeneration \
     com.qti.feature2.stub \
     com.qti.feature2.swmf \
+    com.qti.platformsettings.sm8850 \
     com.qti.qseeaon \
     com.qti.qseeutils \
     com.qti.settings.sm8850 \
@@ -3669,6 +3706,8 @@ PRODUCT_PACKAGES += \
     com.qualcomm.mcx.linearmapper \
     com.qualcomm.mcx.nonlinearmapper \
     com.qualcomm.mcx.policy.mfl \
+    com.qualcomm.mcx.policy.sfl \
+    com.qualcomm.qti.cslcustomhw \
     com.qualcomm.qti.mcx.usecase.extension \
     camera.qcom.core \
     camera.qcom.sm8850 \
@@ -3681,13 +3720,18 @@ PRODUCT_PACKAGES += \
     libPlatformValidatorShared \
     libSNPE \
     libSnpeHtpPrepare \
+    libSnpeHtpV81CalculatorStub \
+    libSnpeHtpV81Stub \
     libaidenoiser \
     libaidenoiserv2 \
+    libaisr \
+    libarc.ion \
     libarcsoft_chi_utils \
     libarcsoft_mcxmflpolicy \
     libarcsoft_pic_trace \
     libarcsoft_portrait_distortion_correction \
     libarcsoft_qnnhtp \
+    libarcsoft_triple_fusion \
     libarcsoft_triple_sat \
     libarcsoft_triple_zoomtranslator \
     libarcsoftofflinedescriptors \
@@ -3730,6 +3774,7 @@ PRODUCT_PACKAGES += \
     libchinodeevautils \
     libchinodehmeutils \
     libcom.qti.chinodeutils \
+    libdscaalgo \
     libgdix_afe \
     libgdix_afe.recovery \
     libgdix_tsa_vantage \
@@ -3751,21 +3796,26 @@ PRODUCT_PACKAGES += \
     libmctfengine_stub \
     libmfGhostDetection \
     libmfec \
+    libmlremosaicengine \
     libmmcamera_bestats \
     libmmcamera_cac \
     libmmcamera_lscv35 \
     libmmcamera_mfnr \
     libmmcamera_mfnr_t4 \
     libmmcamera_pdpc \
+    libmmfp \
     libmot_afd \
     libmot_engine_settings \
     libmotcameramodulemonitor \
     libmotoisdataqueue \
     libmpbase \
+    libofestriping \
     libois_channel_stub \
     libopencv \
     libopencv3a \
     libproj_sot \
+    libqfdadapter \
+    libqfdservice \
     libqfp-service \
     libqll \
     libqllengine \
@@ -3777,6 +3827,7 @@ PRODUCT_PACKAGES += \
     libswregistrationalgo \
     libtfestriping \
     libtriplecam_optical_zoom_control \
+    libtriplecam_optical_zoom_fusion \
     libtriplecam_video_optical_zoom \
     libubifocus \
     libvideoml \
