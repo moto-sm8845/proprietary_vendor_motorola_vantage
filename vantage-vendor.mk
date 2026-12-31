@@ -3489,6 +3489,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/vendor/etc/thp/goodix_firmware.bin:$(TARGET_COPY_OUT_VENDOR)/etc/thp/goodix_firmware.bin \
     vendor/motorola/vantage/proprietary/vendor/etc/thp/odm_tsc_cfg.ini:$(TARGET_COPY_OUT_VENDOR)/etc/thp/odm_tsc_cfg.ini \
     vendor/motorola/vantage/proprietary/vendor/etc/thp/thp_cfg_9916.bin:$(TARGET_COPY_OUT_VENDOR)/etc/thp/thp_cfg_9916.bin \
+    vendor/motorola/vantage/proprietary/vendor/etc/usecaseKvManager.xml:$(TARGET_COPY_OUT_VENDOR)/etc/usecaseKvManager.xml \
     vendor/motorola/vantage/proprietary/vendor/firmware/aw963xx_reg_0.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw963xx_reg_0.bin \
     vendor/motorola/vantage/proprietary/vendor/firmware/mot_dw9784_tele_vantg.prog:$(TARGET_COPY_OUT_VENDOR)/firmware/mot_dw9784_tele_vantg.prog \
     vendor/motorola/vantage/proprietary/vendor/firmware/mot_sem1218s_vantg.prog:$(TARGET_COPY_OUT_VENDOR)/firmware/mot_sem1218s_vantg.prog \
