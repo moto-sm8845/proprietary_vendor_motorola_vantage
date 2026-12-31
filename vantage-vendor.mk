@@ -3370,6 +3370,8 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vantage/proprietary/vendor/etc/acdbdata/alor_qrd/QRD_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/alor_qrd/QRD_workspaceFileXml.qwsp \
     vendor/motorola/vantage/proprietary/vendor/etc/aualgo/ainr_tfv2.dat:$(TARGET_COPY_OUT_VENDOR)/etc/aualgo/ainr_tfv2.dat \
     vendor/motorola/vantage/proprietary/vendor/etc/aualgo/aualgo_arp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/aualgo/aualgo_arp.conf \
+    vendor/motorola/vantage/proprietary/vendor/etc/aualgo/aualgo_comp_aca.conf:$(TARGET_COPY_OUT_VENDOR)/etc/aualgo/aualgo_comp_aca.conf \
+    vendor/motorola/vantage/proprietary/vendor/etc/aualgo/aualgo_spk_satc.conf:$(TARGET_COPY_OUT_VENDOR)/etc/aualgo/aualgo_spk_satc.conf \
     vendor/motorola/vantage/proprietary/vendor/etc/audio/sku_alor/mixer_paths_alor_qrd.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_alor/mixer_paths_alor_qrd.xml \
     vendor/motorola/vantage/proprietary/vendor/etc/audio/sku_alor/resourcemanager_alor_qrd.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_alor/resourcemanager_alor_qrd.xml \
     vendor/motorola/vantage/proprietary/vendor/etc/audio_policy_volumes.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_volumes.xml \
@@ -3841,10 +3843,10 @@ PRODUCT_PACKAGES += \
     HotwordEnrollmentXGoogleHEXAGON_WIDEBAND \
     MotCamera5 \
     MotorolaSettingsProvider \
-    com.motorola.camera.extensions \
     com.motorola.motosignature \
     moto-core_services \
     moto-settings \
+    com.motorola.camera.extensions \
     com.android.hotwordenrollment.common.util \
     com.motorola.hardware.display.panel-service.xml \
     face-default_4.xml \
