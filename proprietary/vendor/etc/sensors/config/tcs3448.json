@@ -1,0 +1,349 @@
+{
+  "config":{
+    "hw_platform": ["MTP", "Surf", "RCM", "QRD", "HDK"],
+    "platform_family": ["167"]
+  },
+  "tcs3448":{
+    "owner": "sns_tcs3448",
+    ".als":{
+      "owner": "sns_tcs3448",
+      ".config":{
+        "owner": "sns_tcs3448",
+        "is_dri":{ "type": "int", "ver": "0",
+          "data": "0"
+        },
+        "hw_id":{ "type": "int", "ver": "0",
+          "data": "1"
+        },
+        "res_idx":{ "type": "int", "ver": "0",
+          "data": "0"
+        },
+        "sync_stream":{ "type": "int", "ver": "0",
+          "data": "0"
+        }
+      }
+    },
+    ".rgb":{
+      "owner": "sns_tcs3448",
+      ".config":{
+        "owner": "sns_tcs3448",
+        "is_dri":{ "type": "int", "ver": "0",
+          "data": "0"
+        },
+        "hw_id":{ "type": "int", "ver": "0",
+          "data": "1"
+        },
+        "res_idx":{ "type": "int", "ver": "0",
+          "data": "0"
+        },
+        "sync_stream":{ "type": "int", "ver": "0",
+          "data": "0"
+        }
+      }
+    },
+    ".flicker":{
+      "owner": "sns_tcs3448",
+      ".config":{
+        "owner": "sns_tcs3448",
+        "is_dri":{ "type": "int", "ver": "0",
+          "data": "0"
+        },
+        "hw_id":{ "type": "int", "ver": "0",
+          "data": "1"
+        },
+        "res_idx":{ "type": "int", "ver": "0",
+          "data": "0"
+        },
+        "sync_stream":{ "type": "int", "ver": "0",
+          "data": "0"
+        }
+      }
+    }
+  },
+  "tcs3448_platform":{
+    "owner": "sns_tcs3448",
+    ".config":{
+      "owner": "sns_tcs3448",
+      "bus_type":{ "type": "int", "ver": "0",
+        "data": "0"
+      },
+      "bus_instance":{ "type": "int", "ver": "0",
+        "data": "2"
+      },
+      "slave_config":{ "type": "int", "ver": "0",
+        "data": "89"
+      },
+      "min_bus_speed_khz":{ "type": "int", "ver": "0",
+        "data": "400"
+      },
+      "max_bus_speed_khz":{ "type": "int", "ver": "0",
+        "data": "400"
+      },
+      "reg_addr_type":{ "type": "int", "ver": "0",
+        "data": "0"
+      },
+      "dri_irq_num":{ "type": "int", "ver": "0",
+        "data": "106"
+      },
+      "irq_pull_type":{ "type": "int", "ver": "0",
+        "data": "3"
+      },
+      "irq_is_chip_pin":{ "type": "int", "ver": "0",
+        "data": "1"
+      },
+      "irq_drive_strength":{ "type": "int", "ver": "0",
+        "data": "0"
+      },
+      "irq_trigger_type":{ "type": "int", "ver": "0",
+        "data": "1"
+      },
+      "num_rail":{ "type": "int", "ver": "0",
+        "data": "2"
+      },
+      "rail_on_state":{ "type": "int", "ver": "0",
+        "data": "2"
+      },
+      "vdd_rail":{ "type": "str", "ver": "0",
+        "data": "L1B_E0"
+      },
+      "vddio_rail":{ "type": "str", "ver": "0",
+        "data": "L1B_E0"
+      },
+      "rigid_body_type":{ "type": "int", "ver": "0",
+      "data": "0"
+      }
+    },
+    ".als":{
+      "owner": "sns_tcs3448",
+      ".fac_cal":{
+        "owner": "sns_tcs3448",
+        "scale":{ "type": "flt", "ver": "0",
+          "data": "1.0"
+        },
+        "bias":{ "type": "flt", "ver": "0",
+          "data": "0.0"
+        },
+		"lux_target":{ "type": "flt", "ver": "0",
+          "data": "0.0"
+        }
+      },
+      ".def_config":{
+        "owner": "sns_tcs3448",
+        "atime_us":{ "type": "flt", "ver": "0",
+          "data": "50000.0"
+        },
+        "fd_time_us":{ "type": "flt", "ver": "0",
+          "data": "1000.0"
+        },
+        "auto_gain":{ "type": "flt", "ver": "0",
+          "data": "1.0"
+        },
+        "again":{ "type": "flt", "ver": "0",
+          "data": "8.0"
+        },
+        "fd_auto_again":{ "type": "flt", "ver": "0",
+          "data": "1.0"
+        },
+        "fd_gain":{ "type": "flt", "ver": "0",
+          "data": "1.0"
+        },
+        "max_again":{ "type": "flt", "ver": "0",
+          "data": "11.0"
+        }
+      },
+      ".ref_channels_count":{
+        "owner": "sns_tcs3448",
+        "ch_0":{ "type": "flt", "ver": "0", "data": "90.0"},
+        "ch_1":{ "type": "flt", "ver": "0", "data": "160.0"},
+        "ch_2":{ "type": "flt", "ver": "0", "data": "140.0"},
+        "ch_3":{ "type": "flt", "ver": "0", "data": "35.0"},
+        "ch_4":{ "type": "flt", "ver": "0", "data": "200.0"},
+        "ch_5":{ "type": "flt", "ver": "0", "data": "38.0"},
+        "ch_6":{ "type": "flt", "ver": "0", "data": "70.0"},
+        "ch_7":{ "type": "flt", "ver": "0", "data": "102.0"},
+        "ch_8":{ "type": "flt", "ver": "0", "data": "110.0"},
+        "ch_9":{ "type": "flt", "ver": "0", "data": "8.0"},
+        "ch_10":{ "type": "flt", "ver": "0", "data": "69.0"},
+        "ch_11":{ "type": "flt", "ver": "0", "data": "20.0"},
+        "ch_12":{ "type": "flt", "ver": "0", "data": "49.0"}
+      },
+     ".rgb_channels_raw":{
+        "owner": "sns_tcs3448",
+        "ch_0":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_1":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_2":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_3":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_4":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_5":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_6":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_7":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_8":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_9":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_10":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_11":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_12":{ "type": "flt", "ver": "0", "data": "1.0"}
+      },
+      ".rgb_channels_scale":{
+        "owner": "sns_tcs3448",
+        "ch_0":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_1":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_2":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_3":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_4":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_5":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_6":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_7":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_8":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_9":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_10":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_11":{ "type": "flt", "ver": "0", "data": "1.0"},
+        "ch_12":{ "type": "flt", "ver": "0", "data": "1.0"}
+      }
+    },
+    ".rgb":{
+      "owner": "sns_tcs3448",
+      ".fac_cal":{
+        "owner": "sns_tcs3448",
+        "scale_l":{ "type": "flt", "ver": "0",
+          "data": "1.0"
+        },
+        "scale_h":{ "type": "flt", "ver": "0",
+          "data": "1.0"
+        }
+      }
+    },
+    ".coefficient":{
+      "owner": "sns_tcs3448",
+      "0":{ "type": "flt", "ver": "0", "data": "15.9" },
+      "1":{ "type": "flt", "ver": "0", "data": "1.66" },
+      "2":{ "type": "flt", "ver": "0", "data": "-1.02" },
+      "3":{ "type": "flt", "ver": "0", "data": "2.36" },
+      "4":{ "type": "flt", "ver": "0", "data": "-3.15" },
+      "5":{ "type": "flt", "ver": "0", "data": "0.0" },
+      "6":{ "type": "flt", "ver": "0", "data": "0.0" },
+      "7":{ "type": "flt", "ver": "0", "data": "0.0" },
+      "8":{ "type": "flt", "ver": "0", "data": "0.0" },
+      "9":{ "type": "flt", "ver": "0", "data": "0.0" },
+      "10":{ "type": "flt", "ver": "0", "data": "600.0" },
+      "11":{ "type": "flt", "ver": "0", "data": "50.0" }
+    },
+    ".xyzcoefficient":{
+      "owner": "sns_tcs3448",
+      "0":{ "type": "flt", "ver": "0", "data": "-0.219866585" },
+      "1":{ "type": "flt", "ver": "0", "data": "-0.672282798" },
+      "2":{ "type": "flt", "ver": "0", "data": "7.85029321" },
+      "3":{ "type": "flt", "ver": "0", "data": "-1.33702729" },
+      "4":{ "type": "flt", "ver": "0", "data": "-0.227214384" },
+      "5":{ "type": "flt", "ver": "0", "data": "-1.29457567" },
+      "6":{ "type": "flt", "ver": "0", "data": "0.000000e+00" },
+      "7":{ "type": "flt", "ver": "0", "data": "19.7304543" },
+      "8":{ "type": "flt", "ver": "0", "data": "-0.209693499" },
+      "9":{ "type": "flt", "ver": "0", "data": "-0.0458410959" },
+      "10":{ "type": "flt", "ver": "0", "data": "-0.266115149" },
+      "11":{ "type": "flt", "ver": "0", "data": "-0.0228426699" },
+      "12":{ "type": "flt", "ver": "0", "data": "0.000000e+00" },
+      "13":{ "type": "flt", "ver": "0", "data": "-0.164906975" },
+      "14":{ "type": "flt", "ver": "0", "data": "0.109442238" },
+      "15":{ "type": "flt", "ver": "0", "data": "-0.342759639" },
+      "16":{ "type": "flt", "ver": "0", "data": "-0.166562663" },
+      "17":{ "type": "flt", "ver": "0", "data": "-1.03339727" },
+      "18":{ "type": "flt", "ver": "0", "data": "23.4148468" },
+      "19":{ "type": "flt", "ver": "0", "data": "0.000000e+00" },
+      "20":{ "type": "flt", "ver": "0", "data": "-1.58923459" },
+      "21":{ "type": "flt", "ver": "0", "data": "-0.480426651" },
+      "22":{ "type": "flt", "ver": "0", "data": "0.0290977746" },
+      "23":{ "type": "flt", "ver": "0", "data": "-0.0895955918" },
+      "24":{ "type": "flt", "ver": "0", "data": "-0.00189776739" },
+      "25":{ "type": "flt", "ver": "0", "data": "0.000000e+00" },
+      "26":{ "type": "flt", "ver": "0", "data": "-0.548470016" },
+      "27":{ "type": "flt", "ver": "0", "data": "-3.14808232" },
+      "28":{ "type": "flt", "ver": "0", "data": "38.5215938" },
+      "29":{ "type": "flt", "ver": "0", "data": "-1.21309842" },
+      "30":{ "type": "flt", "ver": "0", "data": "-0.475339633" },
+      "31":{ "type": "flt", "ver": "0", "data": "-0.127652508" },
+      "32":{ "type": "flt", "ver": "0", "data": "0.000000e+00" },
+      "33":{ "type": "flt", "ver": "0", "data": "-0.452001107" },
+      "34":{ "type": "flt", "ver": "0", "data": "0.0909027282" },
+      "35":{ "type": "flt", "ver": "0", "data": "-0.214981133" },
+      "36":{ "type": "flt", "ver": "0", "data": "-0.334389619" },
+      "37":{ "type": "flt", "ver": "0", "data": "-0.0406398055" },
+      "38":{ "type": "flt", "ver": "0", "data": "0.000000e+00" }
+    }
+  },
+  "tcs3448_cal": {
+    "owner": "sns_tcs3448",
+    ".cal_gain_data": {
+      "owner": "sns_tcs3448",
+      "gain0": {
+        "type": "str",
+        "ver": "0",
+        "data": "1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000"
+      },
+      "gain1": {
+       "type": "str",
+       "ver": "0",
+       "data": "1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000"
+      },
+      "gain2": {
+        "type": "str",
+        "ver": "0",
+        "data": "1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000"
+      },
+      "gain3": {
+        "type": "str",
+        "ver": "0",
+        "data": "1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000"
+      },
+      "gain4": {
+        "type": "str",
+        "ver": "0",
+        "data": "1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000"
+      },
+      "gain5": {
+        "type": "str",
+        "ver": "0",
+        "data": "1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000"
+      },
+      "gain6": {
+        "type": "str",
+        "ver": "0",
+        "data": "1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000"
+      },
+      "gain7": {
+        "type": "str",
+        "ver": "0",
+        "data": "1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000"
+      },
+      "gain8": {
+        "type": "str",
+        "ver": "0",
+        "data": "1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000"
+      },
+      "gain9": {
+        "type": "str",
+        "ver": "0",
+        "data": "1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000"
+      },
+      "gain10": {
+        "type": "str",
+        "ver": "0",
+        "data": "1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000"
+      },
+      "gain11": {
+        "type": "str",
+        "ver": "0",
+        "data": "1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000"
+      },
+      "gain12": {
+        "type": "str",
+        "ver": "0",
+        "data": "1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000"
+      },
+      "gain13": {
+        "type": "str",
+        "ver": "0",
+        "data": "1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000"
+      }
+    }
+  }
+}

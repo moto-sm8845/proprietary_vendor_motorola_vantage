@@ -1,0 +1,17 @@
+[MON-MDM-FR1-1]
+algo_type        monitor
+sampling         5000
+sensor           BACK_TEMP
+thresholds       48000 53000
+thresholds_clr   46000 52000
+actions          modem_lte_dsc+modem_nr_dsc+modem_nr_scg_dsc modem_lte_dsc+modem_nr_dsc+modem_nr_scg_dsc
+action_info      10+9+9 11+11+11
+
+[MON-MDM-UL]
+algo_type        monitor
+sampling         5000
+sensor           BACK_TEMP
+thresholds       48000 53000
+thresholds_clr   46000 52000
+actions          pa_lte_sdr0_dsc+pa_nr_sdr0_dsc+pa_nr_sdr0_scg_dsc pa_lte_sdr0_dsc+pa_nr_sdr0_dsc+pa_nr_sdr0_scg_dsc
+action_info      9+9+9 10+10+10

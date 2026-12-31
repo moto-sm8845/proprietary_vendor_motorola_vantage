@@ -1,0 +1,8 @@
+[MON-CDSP]
+algo_type        monitor
+sampling         2000
+sensor           FRONT_TEMP
+thresholds       38000 42000 45000
+thresholds_clr   36000 40000 43000
+actions          cdsp_sw_hvx cdsp_sw_hvx cdsp_sw_hvx
+action_info      4 6 7
